@@ -1,0 +1,33 @@
+* バージョンタグの発行とリリースノートの作成（参考元）
+> https://zenn.dev/naonao70/articles/74d10a0d58e6d8
+
+***
+# サンプルプラグイン
+
+* バージョンチェック
+
+・npm publishできるかを判定するコマンドラインツール: can-npm-publish
+
+https://efcl.info/2018/06/21/can-npm-publish/
+
+・npmパッケージ公開時にpackage.jsonのバージョンが正しいかチェックするGitHub Actions
+
+https://technote.space/posts/wpdb-package-version-check-action/
+
+* リリースノート作成
+
+・GitHubで使えるリリースノート(ChangeLog)自動生成ツール3選(2021年版)
+
+https://qiita.com/__snow_rabbit__/items/f6c216432a6c02d30857
+
+・ scottbrenner/generate-changelog-action
+
+https://github.com/ScottBrenner/generate-changelog-action
+
+・GitHub Actionsでいい感じのリリースノートを完全自動で作成する
+
+https://zenn.dev/kshida/articles/auto-generate-release-note-with-calver
+
+・GitHub Actions + github-pr-release でリリースノート生成を自動化する
+
+https://qiita.com/suemoc/items/4ad8d942e7f5ba9795f7
